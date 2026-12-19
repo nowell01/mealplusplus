@@ -1,0 +1,119 @@
+package com.example.meal_plus_plus;
+
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.view.View;
+
+import androidx.annotation.Nullable;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
+
+//Utility class: small pieces of code reused by several activities and fragments
+//so they don't have to be rewritten every time (same idea as Utility.AlertMessage in class).
+public final class Utility {
+
+    private Utility() {
+        //static methods only, no objects needed
+    }
+
+    //region Window insets - Click to expand
+    /*
+    Every activity in the course examples starts with the same template:
+
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_main);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
+
+    Edge-to-edge means the app draws behind the status bar and the navigation bar, so we pad the
+    screen to keep buttons and text out from under them.
+    This version does the same with three additions:
+        - the template REPLACES the padding written in the XML layout (android:padding="32dp"
+          is lost); here the insets are added on top of it, so the layout keeps its spacing.
+        - if the screen has the blue app bar, the app bar is padded instead of the whole screen,
+          so its colour continues behind the status bar.
+        - the bottom padding also makes room for the on-screen keyboard (ime) and display cut-outs.
+
+    Fragments are added to the FragmentContainerView after the window insets were first sent out,
+    so the insets are requested again once the fragment's view is attached to the window.
+     */
+    //endregion
+    public static void applyInsets(View root, @Nullable View appBar) {
+        //padding from the XML layout, remembered once (the listener can run many times)
+        final int left = root.getPaddingLeft();
+        final int top = root.getPaddingTop();
+        final int right = root.getPaddingRight();
+        final int bottom = root.getPaddingBottom();
+        final int appBarTop = appBar != null ? appBar.getPaddingTop() : 0;
+
+        ViewCompat.setOnApplyWindowInsetsListener(root, (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars()
+                    | WindowInsetsCompat.Type.displayCutout());
+            Insets keyboard = insets.getInsets(WindowInsetsCompat.Type.ime());
+            int bottomInset = Math.max(systemBars.bottom, keyboard.bottom);
+            if (appBar != null) {
+                appBar.setPadding(appBar.getPaddingLeft(), appBarTop + systemBars.top,
+                        appBar.getPaddingRight(), appBar.getPaddingBottom());
+                v.setPadding(left + systemBars.left, top, right + systemBars.right, bottom + bottomInset);
+            } else {
+                v.setPadding(left + systemBars.left, top + systemBars.top,
+                        right + systemBars.right, bottom + bottomInset);
+            }
+            return WindowInsetsCompat.CONSUMED;
+        });
+
+        if (root.isAttachedToWindow()) {
+            ViewCompat.requestApplyInsets(root);
+        } else {
+            root.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener() {
+                @Override
+                public void onViewAttachedToWindow(View view) {
+                    view.removeOnAttachStateChangeListener(this);
+                    ViewCompat.requestApplyInsets(view);
+                }
+
+                @Override
+                public void onViewDetachedFromWindow(View view) {
+                }
+            });
+        }
+    }
+
+    //Reusable "Are you sure?" dialog: Cancel closes it, the positive button runs onConfirm.
+    //Returns nothing - the dialog stays on screen until the user answers.
+    public static void confirm(Context context, String title, @Nullable String message,
+                               String positive, Runnable onConfirm) {
+        //reference to the Activity is required
+        if (context == null) return;
+
+        //declare dialog and set properties
+        MaterialAlertDialogBuilder dialog = new MaterialAlertDialogBuilder(context);
+        dialog.setTitle(title);
+        if (message != null) dialog.setMessage(message);
+
+        //dialog events
+        dialog.setNegativeButton(R.string.cancel, null); //null listener = just close the dialog
+        dialog.setPositiveButton(positive, (dialogInterface, i) -> onConfirm.run());
+
+        //show the dialog
+        dialog.show();
+    }
+
+    //Reads the app's version name from the package manager
+    //(BuildConfig is not generated by default in AGP 9).
+    public static String versionName(Context context) {
+        try {
+            String version = context.getPackageManager()
+                    .getPackageInfo(context.getPackageName(), 0).versionName;
+            return version != null ? version : "1.0";
+        } catch (PackageManager.NameNotFoundException e) {
+            return "1.0";
+        }
+    }
+}

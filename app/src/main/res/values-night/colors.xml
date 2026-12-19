@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Meal++ colour palette (dark theme). All text pairs meet WCAG 2.2 AA:
+      brand_primary (#AFC6FF) on app_background (#111318) ... 10.6 : 1
+      over_budget (#FFB4AB) on app_background ................ 10.3 : 1
+      under_budget (#8BD8A0) on app_background ............... 10.9 : 1
+-->
+<resources>
+    <color name="brand_primary">#FFAFC6FF</color>
+    <color name="brand_on_primary">#FF0B2E5E</color>
+    <color name="brand_primary_container">#FF2A4777</color>
+    <color name="brand_on_primary_container">#FFD8E2FF</color>
+    <color name="brand_secondary">#FFA5D0B3</color>
+    <color name="brand_on_secondary">#FF0D3723</color>
+    <color name="brand_secondary_container">#FF34486A</color>
+    <color name="brand_on_secondary_container">#FFD6E3F7</color>
+
+    <color name="app_background">#FF111318</color>
+    <color name="app_surface">#FF111318</color>
+    <color name="app_on_surface">#FFE2E2E9</color>
+    <color name="app_surface_variant">#FF44474E</color>
+    <color name="app_on_surface_variant">#FFC4C6D0</color>
+    <color name="app_outline">#FF8E9099</color>
+    <color name="app_outline_variant">#FF44474E</color>
+    <color name="app_surface_container_lowest">#FF0C0E13</color>
+    <color name="app_surface_container_low">#FF191C20</color>
+    <color name="app_surface_container">#FF1D2024</color>
+    <color name="app_surface_container_high">#FF282A2F</color>
+    <color name="app_surface_container_highest">#FF33353A</color>
+
+    <color name="brand_primary_inverse">#FF2F5288</color>
+    <color name="app_surface_inverse">#FFE2E2E9</color>
+    <color name="app_on_surface_inverse">#FF2E3036</color>
+
+    <color name="over_budget">#FFFFB4AB</color>
+    <color name="over_budget_container">#FF93000A</color>
+    <color name="under_budget">#FF8BD8A0</color>
+    <color name="progress_track">#FF1B2F52</color>
+    <color name="splash_background">#FF1E3A66</color>
+    <color name="toolbar_bg">#FF1E3A66</color>
+    <color name="toolbar_on">#FFFFFFFF</color>
+</resources>

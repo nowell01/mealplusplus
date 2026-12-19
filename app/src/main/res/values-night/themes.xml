@@ -1,0 +1,7 @@
+<resources>
+    <!-- Dark theme: same colour roles (values-night/colors.xml), light system-bar icons. -->
+    <style name="Base.Theme.Meal_plus_plus" parent="Common.Theme.Meal_plus_plus">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

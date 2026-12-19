@@ -1,0 +1,205 @@
+<resources>
+    <string name="app_name">Meal++</string>
+    <string name="app_tagline">Log it when you eat it.\nSee what is left for today.</string>
+    <string name="version_label">Version %1$s</string>
+
+    <!-- Loading -->
+    <string name="loading_title">Getting your day ready…</string>
+    <string name="loading_step_db">Opening your food log…</string>
+    <string name="loading_step_sessions">Preparing eating sessions…</string>
+    <string name="loading_step_days">Loading your saved days…</string>
+    <string name="loading_step_done">All set!</string>
+    <string name="loading_percent">%1$d%%</string>
+    <string name="loading_progress_desc">Loading progress</string>
+    <string name="loading_error_title">Could not open your food log</string>
+    <string name="loading_error_message">Something went wrong while opening the database on this device. Please try again.</string>
+    <string name="retry">Try again</string>
+    <string name="close_app">Close app</string>
+
+    <!-- Privacy consent -->
+    <string name="privacy_title">Your privacy</string>
+    <string name="privacy_intro">Before you start, please read how Meal++ handles your information. You only need to do this once.</string>
+    <string name="privacy_point_local_title">Stays on your phone</string>
+    <string name="privacy_point_local">Your foods, calories, notes and goal are saved only in a database on this device.</string>
+    <string name="privacy_point_none_title">Nothing is collected</string>
+    <string name="privacy_point_none">No account, no ads, no analytics, no internet access. We never see your data.</string>
+    <string name="privacy_point_control_title">You are in control</string>
+    <string name="privacy_point_control">Export your history or delete all of it at any time from Settings.</string>
+    <string name="privacy_full_heading">Full privacy policy</string>
+    <string name="privacy_agree_check">I have read and agree to the Meal++ Privacy Policy</string>
+    <string name="privacy_agree">Agree and continue</string>
+    <string name="privacy_decline">Decline</string>
+    <string name="privacy_decline_title">Meal++ needs your agreement</string>
+    <string name="privacy_decline_message">The app cannot be used until you agree to the privacy policy. Nothing has been saved. You can come back and agree at any time.</string>
+    <string name="privacy_decline_back">Go back</string>
+    <string name="privacy_check_first">Tick the box to confirm you agree first.</string>
+    <string name="privacy_policy_title">Privacy policy</string>
+    <string name="privacy_policy">Meal++ Privacy Policy\nVersion 1.0 · Effective December 8, 2026\n\n1. Who we are\nMeal++ is a personal calorie-tracking app. This policy explains what information the app handles and how.\n\n2. Information the app stores\nWhen you use Meal++ you may enter: the dates you log, the names of foods or meals, their calories, the eating session (Breakfast, Snack 1, Lunch, Snack 2, Dinner), whether an entry is a whole meal, the time it was logged, optional notes for a day, and your daily calorie goal. The app also records the date and time you agreed to this policy.\n\n3. Where it is stored\nAll of this information is stored only on your device, in a private SQLite database and app preferences that other apps cannot read. Meal++ has no account system and no servers. It does not request internet access, so it cannot send your information anywhere.\n\n4. What we do not do\nMeal++ does not collect, sell, rent or share personal information. It contains no advertising, analytics, crash-reporting or tracking software, and it does not access your location, contacts, camera, microphone or files.\n\n5. Exporting your data\nIf you choose \"Export history as CSV\" in Settings, the app creates a text file of your log and opens the Android share sheet. Where that file goes (for example email or cloud storage) is entirely your choice and is governed by the app you pick.\n\n6. Backups\nMeal++ opts out of Android cloud backup, so your log is never copied to your Google account. If you set up a new phone with Android\'s direct device-to-device transfer (cable or local Wi-Fi), your log can be copied straight to the new phone.\n\n7. Keeping and deleting your data\nYour data stays on the device until you delete it. You can delete everything at any time in Settings → \"Delete all logged data\", or by clearing the app\'s storage or uninstalling Meal++.\n\n8. Health information\nCalorie entries can be sensitive. Because the data never leaves your phone unless you export it, protect it the same way you protect your phone, for example with a screen lock. Meal++ does not give medical advice. Talk to a health professional before starting a weight-loss plan.\n\n9. Children\nMeal++ is intended for adults (18+) and is not directed at children.\n\n10. Changes to this policy\nIf this policy changes, the app will show the new version and ask for your agreement again before you can continue.\n\n11. Contact\nQuestions about this policy can be sent to the developer using the contact email shown on the app\'s Google Play listing.</string>
+
+    <!-- Main / day screen -->
+    <string name="title_today">Meal++ – Today</string>
+    <string name="title_yesterday">Meal++ – Yesterday</string>
+    <string name="title_tomorrow">Meal++ – Tomorrow</string>
+    <string name="title_other_day">Meal++</string>
+    <string name="prev_day">Previous day</string>
+    <string name="next_day">Next day</string>
+    <string name="choose_date">Choose a date</string>
+    <string name="date_button_desc">Selected date %1$s. Tap to choose another date.</string>
+    <string name="jump_to_today">Back to today</string>
+    <string name="summary_goal">Goal %1$d</string>
+    <string name="summary_eaten">Eaten %1$d</string>
+    <string name="summary_remaining">Remaining %1$d kcal</string>
+    <string name="summary_over">Over by %1$d kcal</string>
+    <string name="summary_per_session">About %1$d kcal per eating session (%2$d sessions)</string>
+    <string name="summary_desc">Daily goal %1$d calories. Eaten %2$d. %3$s.</string>
+    <string name="session_total">%1$d / %2$d</string>
+    <string name="session_total_over">%1$d / %2$d · over</string>
+    <string name="session_desc">%1$s, %2$d of %3$d calories%4$s</string>
+    <string name="session_desc_over">, over target</string>
+    <string name="session_empty">Nothing logged yet</string>
+    <string name="add_to_session">Add food to %1$s</string>
+    <string name="entry_calories">%1$d kcal</string>
+    <string name="entry_whole_meal">Whole meal</string>
+    <string name="entry_meta_whole">Whole meal · logged %1$s</string>
+    <string name="entry_meta">Logged %1$s</string>
+    <string name="entry_desc">%1$s, %2$d calories%3$s. Tap to edit, touch and hold to delete.</string>
+    <string name="entry_desc_whole">, whole meal</string>
+    <string name="entry_deleted">Deleted \"%1$s\"</string>
+    <string name="undo">Undo</string>
+    <string name="history">History</string>
+    <string name="add_food">Add food</string>
+    <string name="notes_title">Notes for this day</string>
+    <string name="notes_empty">Tap to add a note (how you felt, exercise, why you went over…)</string>
+    <string name="notes_dialog_hint">Note</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="clear">Clear</string>
+    <string name="continuing_day">Continuing %1$s where you left off</string>
+    <string name="go_to_today">Go to today</string>
+    <string name="draft_found">You have an unsaved entry: \"%1$s\"</string>
+    <string name="draft_found_unnamed">You have an unsaved food entry</string>
+    <string name="resume">Resume</string>
+    <string name="menu_stats">Statistics</string>
+    <string name="menu_copy_previous">Copy previous day\'s food</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_privacy">Privacy policy</string>
+    <string name="copy_nothing">Nothing was logged on %1$s</string>
+    <string name="copy_title">Copy food from %1$s?</string>
+    <plurals name="copy_message">
+        <item quantity="one">Add the %1$d entry (%2$d kcal) from %3$s to %4$s? Your existing entries stay as they are.</item>
+        <item quantity="other">Add the %1$d entries (%2$d kcal) from %3$s to %4$s? Your existing entries stay as they are.</item>
+    </plurals>
+    <string name="copy_confirm">Copy</string>
+    <plurals name="copy_done">
+        <item quantity="one">Copied %1$d entry</item>
+        <item quantity="other">Copied %1$d entries</item>
+    </plurals>
+    <string name="delete_entry_title">Delete \"%1$s\"?</string>
+
+    <!-- Add / edit food -->
+    <string name="add_food_title">Add food</string>
+    <string name="edit_food_title">Edit food</string>
+    <string name="navigate_up">Go back</string>
+    <string name="add_date">Date: %1$s</string>
+    <string name="food_name_hint">Food or meal name</string>
+    <string name="food_name_helper">For example \"Dates\", or \"Breakfast\" for a whole meal</string>
+    <string name="recent_foods">Quick add from your recent foods</string>
+    <string name="recent_chip_desc">%1$s, %2$d calories</string>
+    <string name="calories_hint">Calories</string>
+    <string name="calories_suffix">kcal</string>
+    <string name="session_hint">Eating session</string>
+    <string name="whole_meal_check">Log as a whole meal</string>
+    <string name="whole_meal_default_name">Whole meal</string>
+    <string name="preview_session">%1$s: %2$d of %3$d kcal used after saving</string>
+    <string name="preview_session_over">%1$s: %2$d of %3$d kcal after saving (%4$d over)</string>
+    <string name="preview_day">Day: %1$d of %2$d kcal</string>
+    <string name="error_name_required">Enter a food or meal name</string>
+    <string name="error_calories_required">Enter the calories</string>
+    <string name="error_calories_range">Enter a number between 1 and 10000</string>
+    <string name="saved_entry">Saved \"%1$s\"</string>
+    <string name="updated_entry">Updated \"%1$s\"</string>
+    <string name="discard_title">Discard this entry?</string>
+    <string name="discard_message">What you typed has not been saved.</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="delete_entry">Delete entry</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="filter_all">All days</string>
+    <string name="filter_within">Within goal</string>
+    <string name="filter_over">Over goal</string>
+    <string name="filter_desc">Filter days</string>
+    <plurals name="history_summary">
+        <item quantity="one">%1$d day logged · average %2$d kcal · %3$d within goal</item>
+        <item quantity="other">%1$d days logged · average %2$d kcal · %3$d within goal</item>
+    </plurals>
+    <string name="history_empty">No saved days yet.\nLog your first food on the Today screen and it will appear here.</string>
+    <string name="history_empty_filter">No days match this filter.</string>
+    <string name="history_totals">%1$d / %2$d kcal · %3$d entries</string>
+    <string name="history_totals_one">%1$d / %2$d kcal · 1 entry</string>
+    <string name="history_within">Within goal (%1$d kcal left)</string>
+    <string name="history_over">Over goal by %1$d kcal</string>
+    <string name="history_has_notes">Has a note</string>
+    <string name="history_hint">Tap a day to open it. Touch and hold to delete it.</string>
+    <string name="back_to_today">Back to Today</string>
+    <string name="delete_day_title">Delete %1$s?</string>
+    <string name="delete_day_message">All food entries and the note for this day will be permanently deleted.</string>
+    <string name="day_deleted">Deleted %1$s</string>
+    <string name="status_within_desc">Within goal</string>
+    <string name="status_over_desc">Over goal</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_range_7">7 days</string>
+    <string name="stats_range_14">14 days</string>
+    <string name="stats_range_30">30 days</string>
+    <string name="stats_chart_title">Calories per day vs. goal</string>
+    <string name="stats_legend">Bars: calories eaten. Dashed line: daily goal. ▲ marks a day over goal.</string>
+    <string name="stats_avg">Average per logged day</string>
+    <string name="stats_within">Days within goal</string>
+    <string name="stats_streak">Current streak</string>
+    <string name="stats_deficit">Calories under goal</string>
+    <string name="stats_kcal">%1$d kcal</string>
+    <string name="stats_of">%1$d of %2$d</string>
+    <plurals name="stats_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="stats_deficit_kg">≈ %1$.2f kg of body weight*</string>
+    <string name="stats_surplus_kg">≈ %1$.2f kg gained*</string>
+    <string name="stats_no_data">No days logged in this period yet.</string>
+    <string name="stats_disclaimer">* Estimate only, using roughly 7700 kcal per kg of body weight. Meal++ is not medical advice.</string>
+    <string name="stats_chart_desc">Chart of the last %1$d days. %2$d days logged, average %3$d calories, %4$d days within goal.</string>
+    <string name="stats_streak_hint">Logged days in a row within goal</string>
+    <string name="stats_range_desc">Time period</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_goal_section">Daily calorie goal</string>
+    <string name="settings_goal_hint">Calories per day</string>
+    <string name="settings_goal_helper">Used for new days. Past days keep the goal they had.</string>
+    <string name="settings_apply_today">Also use this goal for today</string>
+    <string name="settings_save_goal">Save goal</string>
+    <string name="settings_goal_error">Enter a goal between 500 and 10000</string>
+    <string name="settings_goal_saved">Daily goal saved: %1$d kcal</string>
+    <string name="settings_data_section">Your data</string>
+    <string name="settings_export">Export history as CSV</string>
+    <string name="settings_export_empty">There is nothing to export yet</string>
+    <string name="settings_export_subject">Meal++ food log</string>
+    <string name="settings_export_chooser">Share your food log</string>
+    <string name="settings_delete_all">Delete all logged data</string>
+    <string name="settings_delete_all_title">Delete everything?</string>
+    <string name="settings_delete_all_message">Every logged day, food entry and note will be permanently deleted from this device. This cannot be undone.</string>
+    <string name="settings_delete_all_done">All logged data deleted</string>
+    <string name="settings_privacy_section">Privacy</string>
+    <string name="settings_consent_status">You agreed to privacy policy v%1$s on %2$s.</string>
+    <string name="settings_view_policy">Read the privacy policy</string>
+    <string name="settings_withdraw">Withdraw agreement</string>
+    <string name="settings_withdraw_title">Withdraw your agreement?</string>
+    <string name="settings_withdraw_message">Meal++ will close and ask for your agreement again next time you open it. Your logged food is not deleted.</string>
+    <string name="settings_withdraw_confirm">Withdraw</string>
+    <string name="settings_about_section">About</string>
+    <string name="settings_about">Meal++ %1$s · Works offline · No ads · No account</string>
+</resources>

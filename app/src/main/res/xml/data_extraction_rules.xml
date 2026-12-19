@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Meal++ never uploads the food log to Google Drive (cloud backup is excluded).
+    A direct phone-to-phone transfer (cable / local Wi-Fi when setting up a new phone) may copy it,
+    so the user does not lose their history when they change devices.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="mealplusplus.db" />
+        <include domain="sharedpref" path="meal_prefs.xml" />
+        <include domain="file" path="draft" />
+    </device-transfer>
+</data-extraction-rules>

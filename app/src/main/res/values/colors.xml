@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Meal++ colour palette (light theme).
+    Every text/background pair below meets WCAG 2.2 AA (4.5:1 for normal text):
+      white on brand_primary (#2F5288) ............ 7.8 : 1
+      brand_primary on app_background (#F7F9FC) ... 7.4 : 1
+      over_budget (#B3261E) on white ............... 6.5 : 1
+      under_budget (#1B6E3A) on white .............. 6.2 : 1
+      app_on_surface_variant (#44474E) on white .... 9.3 : 1
+    Status is never shown by colour alone: over-budget rows also get an icon and the word "over".
+-->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_primary">#FF2F5288</color>
+    <color name="brand_on_primary">#FFFFFFFF</color>
+    <color name="brand_primary_container">#FFD8E2FF</color>
+    <color name="brand_on_primary_container">#FF001A41</color>
+    <color name="brand_secondary">#FF3E6A4F</color>
+    <color name="brand_on_secondary">#FFFFFFFF</color>
+    <color name="brand_secondary_container">#FFD6E3F7</color>
+    <color name="brand_on_secondary_container">#FF0F1D33</color>
+
+    <color name="app_background">#FFF7F9FC</color>
+    <color name="app_surface">#FFF7F9FC</color>
+    <color name="app_on_surface">#FF1A1C20</color>
+    <color name="app_surface_variant">#FFE0E2EC</color>
+    <color name="app_on_surface_variant">#FF44474E</color>
+    <color name="app_outline">#FF74777F</color>
+    <color name="app_outline_variant">#FFC4C6D0</color>
+    <color name="app_surface_container_lowest">#FFFFFFFF</color>
+    <color name="app_surface_container_low">#FFF1F3F9</color>
+    <color name="app_surface_container">#FFEBEEF4</color>
+    <color name="app_surface_container_high">#FFE5E8EE</color>
+    <color name="app_surface_container_highest">#FFE0E2E8</color>
+
+    <color name="brand_primary_inverse">#FFAFC6FF</color>
+    <color name="app_surface_inverse">#FF2E3036</color>
+    <color name="app_on_surface_inverse">#FFF0F0F7</color>
+
+    <color name="over_budget">#FFB3261E</color>
+    <color name="over_budget_container">#FFFFDAD6</color>
+    <color name="under_budget">#FF1B6E3A</color>
+    <color name="progress_track">#FFFFFFFF</color>
+    <color name="splash_background">#FF2F5288</color>
+    <color name="toolbar_bg">#FF2F5288</color>
+    <color name="toolbar_on">#FFFFFFFF</color>
+</resources>
