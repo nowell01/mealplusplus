@@ -30,21 +30,9 @@ signing.properties
 secrets.properties
 .env
 
-# Android Studio / IntelliJ (per-user state; shared project settings stay tracked)
+# Android Studio / IntelliJ
 *.iml
-/.idea/caches/
-/.idea/libraries/
-/.idea/shelf/
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-/.idea/deploymentTargetSelector.xml
-/.idea/deploymentTargetDropDown.xml
-/.idea/deviceManager.xml
-/.idea/tasks.xml
-/.idea/usage.statistics.xml
-/.idea/dictionaries/
+.idea/
 
 # Profiling, captures, crash dumps and logs
 /captures/
